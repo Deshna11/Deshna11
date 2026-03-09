@@ -18,4 +18,4 @@ Deep Learning
 Data Science
 
 ## Connect With Me
-LinkedIn: linkedin.com/in/deshna-sanghvi-b06845306/
+LinkedIn: linkedin.com/in/deshna-sanghvi-/
